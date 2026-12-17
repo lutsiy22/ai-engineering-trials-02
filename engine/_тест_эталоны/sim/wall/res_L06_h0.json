@@ -1,0 +1,142 @@
+{
+ "stick_moved_max_m": [
+  1.149,
+  1.113,
+  1.014
+ ],
+ "name": "wall",
+ "level": 6,
+ "h": 0.36,
+ "hit": 0.0,
+ "v_impact_max": 2.66,
+ "energy_J": 17.7,
+ "fail": null,
+ "car_move_mm": 0.0,
+ "ball_y_max": -0.097,
+ "broken_nodes": 18,
+ "nodes": 25,
+ "first_breaks": [
+  {
+   "t": 1.38,
+   "node": 22,
+   "xyz": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.4,
+   "node": 1,
+   "xyz": [
+    -0.6,
+    0.0,
+    0.3
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.4,
+   "node": 10,
+   "xyz": [
+    0.0,
+    0.0,
+    0.6
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.4,
+   "node": 11,
+   "xyz": [
+    0.0,
+    0.0,
+    0.9
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.4,
+   "node": 17,
+   "xyz": [
+    0.6,
+    0.0,
+    0.3
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.62,
+   "node": 19,
+   "xyz": [
+    0.6,
+    0.0,
+    0.9
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.65,
+   "node": 9,
+   "xyz": [
+    0.0,
+    0.0,
+    0.3
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.77,
+   "node": 14,
+   "xyz": [
+    0.3,
+    0.0,
+    0.6
+   ],
+   "anchor": false
+  }
+ ],
+ "members": 44,
+ "length_m": 16.55,
+ "params": {
+  "fps": 60,
+  "substeps": 20,
+  "iters": 60,
+  "stick": 0.03,
+  "density": 500.0,
+  "thr": 0.15,
+  "thr_m": 0.01,
+  "anchor": 3.0,
+  "ball_r": 0.2,
+  "ball_m": 5.0,
+  "rope": 6.0,
+  "rest": [
+   0.0,
+   -0.55,
+   0.55
+  ],
+  "h0": 0.12,
+  "h_step": 0.04,
+  "hits": [
+   0.0,
+   -0.15,
+   0.15
+  ],
+  "car": {
+   "size": [
+    1.0,
+    0.5,
+    0.6
+   ],
+   "at": [
+    0.0,
+    1.1,
+    0.3
+   ],
+   "mass": 400.0
+  },
+  "after": 1.5,
+  "move": 0.02
+ }
+}
