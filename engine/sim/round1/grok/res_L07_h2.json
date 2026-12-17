@@ -1,0 +1,112 @@
+{
+ "stick_moved_max_m": [
+  1.381,
+  0.55,
+  0.5
+ ],
+ "name": "Axial Pin Truss",
+ "level": 7,
+ "h": 0.4,
+ "hit": 0.15,
+ "v_impact_max": 2.8,
+ "energy_J": 19.6,
+ "fail": null,
+ "car_move_mm": 0,
+ "ball_y_max": 0.245,
+ "broken_nodes": 5,
+ "nodes": 30,
+ "first_breaks": [
+  {
+   "t": 1.27,
+   "node": 13,
+   "xyz": [
+    0.15,
+    -0.3,
+    0.55
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.28,
+   "node": 14,
+   "xyz": [
+    0.3,
+    -0.3,
+    0.55
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.3,
+   "node": 12,
+   "xyz": [
+    0.0,
+    -0.3,
+    0.55
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.45,
+   "node": 23,
+   "xyz": [
+    0.15,
+    0.0,
+    0.3
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.48,
+   "node": 24,
+   "xyz": [
+    0.3,
+    0.0,
+    0.3
+   ],
+   "anchor": false
+  }
+ ],
+ "members": 63,
+ "length_m": 19.83,
+ "params": {
+  "fps": 60,
+  "substeps": 20,
+  "iters": 60,
+  "stick": 0.03,
+  "density": 500.0,
+  "thr": 0.15,
+  "thr_m": 0.01,
+  "anchor": 3.0,
+  "ball_r": 0.2,
+  "ball_m": 5.0,
+  "rope": 6.0,
+  "rest": [
+   0.0,
+   -0.55,
+   0.55
+  ],
+  "h0": 0.12,
+  "h_step": 0.04,
+  "hits": [
+   0.0,
+   -0.15,
+   0.15
+  ],
+  "car": {
+   "size": [
+    1.0,
+    0.5,
+    0.6
+   ],
+   "at": [
+    0.0,
+    1.1,
+    0.3
+   ],
+   "mass": 400.0
+  },
+  "after": 1.5,
+  "move": 0.02
+ }
+}

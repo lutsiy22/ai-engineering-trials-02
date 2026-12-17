@@ -1,0 +1,142 @@
+{
+ "stick_moved_max_m": [
+  0.856,
+  0.842,
+  0.809
+ ],
+ "name": "Splayed Pyramidal Impact Truss",
+ "level": 11,
+ "h": 0.56,
+ "hit": -0.15,
+ "v_impact_max": 3.31,
+ "energy_J": 27.5,
+ "fail": null,
+ "car_move_mm": 0.0,
+ "ball_y_max": 0.552,
+ "broken_nodes": 10,
+ "nodes": 20,
+ "first_breaks": [
+  {
+   "t": 1.27,
+   "node": 1,
+   "xyz": [
+    -0.15,
+    -0.3,
+    0.55
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.28,
+   "node": 4,
+   "xyz": [
+    -0.15,
+    0.26,
+    0.55
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.28,
+   "node": 10,
+   "xyz": [
+    0.0,
+    0.26,
+    0.55
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.3,
+   "node": 7,
+   "xyz": [
+    0.0,
+    -0.3,
+    0.55
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.32,
+   "node": 19,
+   "xyz": [
+    0.075,
+    -0.25,
+    0.41
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.37,
+   "node": 16,
+   "xyz": [
+    0.15,
+    0.26,
+    0.55
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.37,
+   "node": 18,
+   "xyz": [
+    -0.075,
+    -0.25,
+    0.41
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.73,
+   "node": 3,
+   "xyz": [
+    -0.3,
+    0.26,
+    0.0
+   ],
+   "anchor": true
+  }
+ ],
+ "members": 52,
+ "length_m": 19.8,
+ "params": {
+  "fps": 60,
+  "substeps": 20,
+  "iters": 60,
+  "stick": 0.03,
+  "density": 500.0,
+  "thr": 0.15,
+  "thr_m": 0.01,
+  "anchor": 3.0,
+  "ball_r": 0.2,
+  "ball_m": 5.0,
+  "rope": 6.0,
+  "rest": [
+   0.0,
+   -0.55,
+   0.55
+  ],
+  "h0": 0.12,
+  "h_step": 0.04,
+  "hits": [
+   0.0,
+   -0.15,
+   0.15
+  ],
+  "car": {
+   "size": [
+    1.0,
+    0.5,
+    0.6
+   ],
+   "at": [
+    0.0,
+    1.1,
+    0.3
+   ],
+   "mass": 400.0
+  },
+  "after": 1.5,
+  "move": 0.02
+ }
+}

@@ -1,0 +1,4 @@
+Total stick length is 22.28 m (budget 20.0 m).
+Sticks 38 (nodes 2-9) and 39 (nodes 3-8) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 40 (nodes 8-15) and 41 (nodes 9-14) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 42 (nodes 14-21) and 43 (nodes 15-20) come 0.0 cm close without sharing a node (min 5 cm).

@@ -1,0 +1,142 @@
+{
+ "stick_moved_max_m": [
+  0.588,
+  0.423,
+  0.375
+ ],
+ "name": "Twin Impact Fans",
+ "level": 6,
+ "h": 0.36,
+ "hit": -0.15,
+ "v_impact_max": 2.66,
+ "energy_J": 17.7,
+ "fail": null,
+ "car_move_mm": 0,
+ "ball_y_max": 0.364,
+ "broken_nodes": 14,
+ "nodes": 22,
+ "first_breaks": [
+  {
+   "t": 1.28,
+   "node": 0,
+   "xyz": [
+    -0.15,
+    -0.26,
+    0.551
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.28,
+   "node": 2,
+   "xyz": [
+    -0.27,
+    -0.3,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.28,
+   "node": 6,
+   "xyz": [
+    -0.03,
+    -0.3,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.28,
+   "node": 7,
+   "xyz": [
+    -0.27,
+    0.3,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.28,
+   "node": 8,
+   "xyz": [
+    -0.21,
+    0.3,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.28,
+   "node": 9,
+   "xyz": [
+    -0.15,
+    0.3,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.28,
+   "node": 10,
+   "xyz": [
+    -0.09,
+    0.3,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.28,
+   "node": 11,
+   "xyz": [
+    -0.03,
+    0.3,
+    0.0
+   ],
+   "anchor": true
+  }
+ ],
+ "members": 21,
+ "length_m": 13.79,
+ "params": {
+  "fps": 60,
+  "substeps": 20,
+  "iters": 60,
+  "stick": 0.03,
+  "density": 500.0,
+  "thr": 0.15,
+  "thr_m": 0.01,
+  "anchor": 3.0,
+  "ball_r": 0.2,
+  "ball_m": 5.0,
+  "rope": 6.0,
+  "rest": [
+   0.0,
+   -0.55,
+   0.55
+  ],
+  "h0": 0.12,
+  "h_step": 0.04,
+  "hits": [
+   0.0,
+   -0.15,
+   0.15
+  ],
+  "car": {
+   "size": [
+    1.0,
+    0.5,
+    0.6
+   ],
+   "at": [
+    0.0,
+    1.1,
+    0.3
+   ],
+   "mass": 400.0
+  },
+  "after": 1.5,
+  "move": 0.02
+ }
+}

@@ -1,0 +1,7 @@
+Claude Fable 5.2: OK с попытки 1, {'nodes': 32, 'sticks': 31, 'length_m': 19.34, 'height_m': 0.55, 'anchors': 30}, потрачено всего $2.11
+GPT-6.3 Astra: OK с попытки 1, {'nodes': 22, 'sticks': 21, 'length_m': 13.79, 'height_m': 0.551, 'anchors': 20}, потрачено всего $2.17
+Gemini 4 Neon: ДИСКВАЛИФИКАЦИЯ — Could not read a JSON object from your answer (Expecting value: line 1 column 1 (char 0)).
+Grok 4.7: OK с попытки 1, {'nodes': 30, 'sticks': 63, 'length_m': 19.83, 'height_m': 0.55, 'anchors': 15}, потрачено всего $4.70
+Qwen4 Max: OK с попытки 2, {'nodes': 29, 'sticks': 58, 'length_m': 19.83, 'height_m': 0.55, 'anchors': 10}, потрачено всего $5.23
+Kimi K3.1 Pro: OK с попытки 1, {'nodes': 20, 'sticks': 52, 'length_m': 19.99, 'height_m': 0.8, 'anchors': 6}, потрачено всего $5.59
+DeepSeek V4.1: OK с попытки 1, {'nodes': 32, 'sticks': 66, 'length_m': 19.84, 'height_m': 0.75, 'anchors': 12}, потрачено всего $5.60

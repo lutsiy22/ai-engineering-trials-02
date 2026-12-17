@@ -1,0 +1,7 @@
+Claude Fable 5.2: OK с попытки 1, {'nodes': 32, 'sticks': 31, 'length_m': 19.39, 'height_m': 0.55, 'anchors': 30}, потрачено всего $6.64
+GPT-6.3 Astra: OK с попытки 2, {'nodes': 22, 'sticks': 25, 'length_m': 12.95, 'height_m': 0.551, 'anchors': 12}, потрачено всего $6.75
+Gemini 4 Neon: не участвует
+Grok 4.7: OK с попытки 2, {'nodes': 30, 'sticks': 68, 'length_m': 18.16, 'height_m': 0.55, 'anchors': 10}, потрачено всего $7.46
+Qwen4 Max: OK с попытки 2, {'nodes': 29, 'sticks': 59, 'length_m': 17.52, 'height_m': 0.5, 'anchors': 15}, потрачено всего $7.71
+Kimi K3.1 Pro: OK с попытки 1, {'nodes': 20, 'sticks': 52, 'length_m': 19.8, 'height_m': 0.8, 'anchors': 6}, потрачено всего $8.09
+DeepSeek V4.1: ДИСКВАЛИФИКАЦИЯ — "name" is longer than 30 characters.

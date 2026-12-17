@@ -1,0 +1,9 @@
+"name" is longer than 30 characters.
+Sticks 18 (nodes 19-10) and 34 (nodes 23-5) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 19 (nodes 19-11) and 35 (nodes 23-6) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 22 (nodes 20-11) and 38 (nodes 24-6) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 23 (nodes 20-12) and 39 (nodes 24-7) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 26 (nodes 21-12) and 42 (nodes 25-7) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 27 (nodes 21-13) and 43 (nodes 25-8) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 30 (nodes 22-13) and 46 (nodes 26-8) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 31 (nodes 22-14) and 47 (nodes 26-9) come 0.0 cm close without sharing a node (min 5 cm).

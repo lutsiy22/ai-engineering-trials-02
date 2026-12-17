@@ -1,0 +1,142 @@
+{
+ "stick_moved_max_m": [
+  1.238,
+  1.037,
+  0.753
+ ],
+ "name": "X-Braced Crash Fence",
+ "level": 14,
+ "h": 0.68,
+ "hit": 0.0,
+ "v_impact_max": 3.65,
+ "energy_J": 33.4,
+ "fail": null,
+ "car_move_mm": 0.0,
+ "ball_y_max": 0.376,
+ "broken_nodes": 16,
+ "nodes": 32,
+ "first_breaks": [
+  {
+   "t": 1.27,
+   "node": 14,
+   "xyz": [
+    -0.1,
+    -0.3,
+    0.55
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.27,
+   "node": 15,
+   "xyz": [
+    0.1,
+    -0.3,
+    0.55
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.27,
+   "node": 30,
+   "xyz": [
+    0.0,
+    -0.3,
+    0.45
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.28,
+   "node": 26,
+   "xyz": [
+    -0.1,
+    0.24,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.28,
+   "node": 27,
+   "xyz": [
+    0.1,
+    0.24,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.28,
+   "node": 31,
+   "xyz": [
+    0.0,
+    -0.03,
+    0.275
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.35,
+   "node": 20,
+   "xyz": [
+    -0.1,
+    -0.3,
+    0.75
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.42,
+   "node": 7,
+   "xyz": [
+    -0.3,
+    -0.3,
+    0.35
+   ],
+   "anchor": false
+  }
+ ],
+ "members": 66,
+ "length_m": 19.84,
+ "params": {
+  "fps": 60,
+  "substeps": 20,
+  "iters": 60,
+  "stick": 0.03,
+  "density": 500.0,
+  "thr": 0.15,
+  "thr_m": 0.01,
+  "anchor": 3.0,
+  "ball_r": 0.2,
+  "ball_m": 5.0,
+  "rope": 6.0,
+  "rest": [
+   0.0,
+   -0.55,
+   0.55
+  ],
+  "h0": 0.12,
+  "h_step": 0.04,
+  "hits": [
+   0.0,
+   -0.15,
+   0.15
+  ],
+  "car": {
+   "size": [
+    1.0,
+    0.5,
+    0.6
+   ],
+   "at": [
+    0.0,
+    1.1,
+    0.3
+   ],
+   "mass": 400.0
+  },
+  "after": 1.5,
+  "move": 0.02
+ }
+}

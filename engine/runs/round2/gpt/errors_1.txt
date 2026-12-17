@@ -1,0 +1,12 @@
+The structure falls apart into 5 separate pieces; all sticks must be connected.
+Sticks 2 (nodes 0-12) and 6 (nodes 2-14) come 4.7 cm close without sharing a node (min 5 cm).
+Sticks 4 (nodes 1-13) and 8 (nodes 3-15) come 4.7 cm close without sharing a node (min 5 cm).
+Sticks 6 (nodes 2-14) and 12 (nodes 4-20) come 4.7 cm close without sharing a node (min 5 cm).
+Sticks 7 (nodes 2-16) and 11 (nodes 4-18) come 4.7 cm close without sharing a node (min 5 cm).
+Sticks 7 (nodes 2-16) and 12 (nodes 4-20) come 4.7 cm close without sharing a node (min 5 cm).
+Sticks 8 (nodes 3-15) and 14 (nodes 5-21) come 4.7 cm close without sharing a node (min 5 cm).
+Sticks 9 (nodes 3-17) and 13 (nodes 5-19) come 4.7 cm close without sharing a node (min 5 cm).
+Sticks 9 (nodes 3-17) and 14 (nodes 5-21) come 4.7 cm close without sharing a node (min 5 cm).
+Sticks 11 (nodes 4-18) and 17 (nodes 6-24) come 4.7 cm close without sharing a node (min 5 cm).
+Sticks 13 (nodes 5-19) and 19 (nodes 7-25) come 4.7 cm close without sharing a node (min 5 cm).
+... and 2 more pairs of sticks that are too close.

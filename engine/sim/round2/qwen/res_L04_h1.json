@@ -1,0 +1,75 @@
+{
+ "stick_moved_max_m": [
+  0.36,
+  0.253,
+  0.249
+ ],
+ "name": "Triple-Layer Crush Anchor",
+ "level": 4,
+ "h": 0.28,
+ "hit": -0.15,
+ "v_impact_max": 2.34,
+ "energy_J": 13.7,
+ "fail": {
+  "t": 2.033,
+  "why": "ball"
+ },
+ "car_move_mm": 0.0,
+ "ball_y_max": 0.672,
+ "broken_nodes": 1,
+ "nodes": 29,
+ "first_breaks": [
+  {
+   "t": 1.27,
+   "node": 27,
+   "xyz": [
+    -0.15,
+    -0.3,
+    0.5
+   ],
+   "anchor": false
+  }
+ ],
+ "members": 59,
+ "length_m": 17.52,
+ "params": {
+  "fps": 60,
+  "substeps": 20,
+  "iters": 60,
+  "stick": 0.03,
+  "density": 500.0,
+  "thr": 0.15,
+  "thr_m": 0.01,
+  "anchor": 3.0,
+  "ball_r": 0.2,
+  "ball_m": 5.0,
+  "rope": 6.0,
+  "rest": [
+   0.0,
+   -0.55,
+   0.55
+  ],
+  "h0": 0.12,
+  "h_step": 0.04,
+  "hits": [
+   0.0,
+   -0.15,
+   0.15
+  ],
+  "car": {
+   "size": [
+    1.0,
+    0.5,
+    0.6
+   ],
+   "at": [
+    0.0,
+    1.1,
+    0.3
+   ],
+   "mass": 400.0
+  },
+  "after": 1.5,
+  "move": 0.02
+ }
+}

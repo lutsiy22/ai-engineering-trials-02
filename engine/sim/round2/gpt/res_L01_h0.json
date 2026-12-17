@@ -1,0 +1,142 @@
+{
+ "stick_moved_max_m": [
+  0.808,
+  0.734,
+  0.721
+ ],
+ "name": "Five-Stage Continuous Arrestor",
+ "level": 1,
+ "h": 0.16,
+ "hit": 0.0,
+ "v_impact_max": 1.77,
+ "energy_J": 7.8,
+ "fail": null,
+ "car_move_mm": 0.0,
+ "ball_y_max": 0.386,
+ "broken_nodes": 10,
+ "nodes": 22,
+ "first_breaks": [
+  {
+   "t": 1.32,
+   "node": 0,
+   "xyz": [
+    -0.18,
+    -0.24,
+    0.551
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.32,
+   "node": 1,
+   "xyz": [
+    0.18,
+    -0.24,
+    0.551
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.37,
+   "node": 2,
+   "xyz": [
+    -0.18,
+    -0.12,
+    0.551
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.37,
+   "node": 3,
+   "xyz": [
+    0.18,
+    -0.12,
+    0.551
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.42,
+   "node": 4,
+   "xyz": [
+    -0.18,
+    0.0,
+    0.551
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.45,
+   "node": 5,
+   "xyz": [
+    0.18,
+    0.0,
+    0.551
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.5,
+   "node": 6,
+   "xyz": [
+    -0.18,
+    0.12,
+    0.551
+   ],
+   "anchor": false
+  },
+  {
+   "t": 1.55,
+   "node": 7,
+   "xyz": [
+    0.18,
+    0.12,
+    0.551
+   ],
+   "anchor": false
+  }
+ ],
+ "members": 25,
+ "length_m": 12.95,
+ "params": {
+  "fps": 60,
+  "substeps": 20,
+  "iters": 60,
+  "stick": 0.03,
+  "density": 500.0,
+  "thr": 0.15,
+  "thr_m": 0.01,
+  "anchor": 3.0,
+  "ball_r": 0.2,
+  "ball_m": 5.0,
+  "rope": 6.0,
+  "rest": [
+   0.0,
+   -0.55,
+   0.55
+  ],
+  "h0": 0.12,
+  "h_step": 0.04,
+  "hits": [
+   0.0,
+   -0.15,
+   0.15
+  ],
+  "car": {
+   "size": [
+    1.0,
+    0.5,
+    0.6
+   ],
+   "at": [
+    0.0,
+    1.1,
+    0.3
+   ],
+   "mass": 400.0
+  },
+  "after": 1.5,
+  "move": 0.02
+ }
+}

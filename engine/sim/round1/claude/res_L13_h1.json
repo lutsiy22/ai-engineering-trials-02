@@ -1,0 +1,142 @@
+{
+ "stick_moved_max_m": [
+  0.603,
+  0.596,
+  0.537
+ ],
+ "name": "Twin Fan A-Frames",
+ "level": 13,
+ "h": 0.64,
+ "hit": -0.15,
+ "v_impact_max": 3.54,
+ "energy_J": 31.4,
+ "fail": null,
+ "car_move_mm": 0,
+ "ball_y_max": 0.077,
+ "broken_nodes": 16,
+ "nodes": 32,
+ "first_breaks": [
+  {
+   "t": 1.33,
+   "node": 24,
+   "xyz": [
+    -0.03,
+    0.3,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.33,
+   "node": 25,
+   "xyz": [
+    -0.065,
+    0.3,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.33,
+   "node": 26,
+   "xyz": [
+    -0.1,
+    0.3,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.33,
+   "node": 27,
+   "xyz": [
+    -0.135,
+    0.3,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.33,
+   "node": 28,
+   "xyz": [
+    -0.165,
+    0.3,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.33,
+   "node": 29,
+   "xyz": [
+    -0.2,
+    0.3,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.33,
+   "node": 30,
+   "xyz": [
+    -0.235,
+    0.3,
+    0.0
+   ],
+   "anchor": true
+  },
+  {
+   "t": 1.33,
+   "node": 31,
+   "xyz": [
+    -0.27,
+    0.3,
+    0.0
+   ],
+   "anchor": true
+  }
+ ],
+ "members": 31,
+ "length_m": 19.34,
+ "params": {
+  "fps": 60,
+  "substeps": 20,
+  "iters": 60,
+  "stick": 0.03,
+  "density": 500.0,
+  "thr": 0.15,
+  "thr_m": 0.01,
+  "anchor": 3.0,
+  "ball_r": 0.2,
+  "ball_m": 5.0,
+  "rope": 6.0,
+  "rest": [
+   0.0,
+   -0.55,
+   0.55
+  ],
+  "h0": 0.12,
+  "h_step": 0.04,
+  "hits": [
+   0.0,
+   -0.15,
+   0.15
+  ],
+  "car": {
+   "size": [
+    1.0,
+    0.5,
+    0.6
+   ],
+   "at": [
+    0.0,
+    1.1,
+    0.3
+   ],
+   "mass": 400.0
+  },
+  "after": 1.5,
+  "move": 0.02
+ }
+}

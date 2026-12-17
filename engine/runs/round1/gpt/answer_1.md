@@ -1,0 +1,53 @@
+```json
+{
+  "name": "Twin Impact Fans",
+  "nodes": [
+    [-0.15, -0.26, 0.551],
+    [0.15, -0.26, 0.551],
+    [-0.27, -0.30, 0.0],
+    [-0.21, -0.30, 0.0],
+    [-0.15, -0.30, 0.0],
+    [-0.09, -0.30, 0.0],
+    [-0.03, -0.30, 0.0],
+    [-0.27, 0.30, 0.0],
+    [-0.21, 0.30, 0.0],
+    [-0.15, 0.30, 0.0],
+    [-0.09, 0.30, 0.0],
+    [-0.03, 0.30, 0.0],
+    [0.03, -0.30, 0.0],
+    [0.09, -0.30, 0.0],
+    [0.15, -0.30, 0.0],
+    [0.21, -0.30, 0.0],
+    [0.27, -0.30, 0.0],
+    [0.03, 0.30, 0.0],
+    [0.09, 0.30, 0.0],
+    [0.15, 0.30, 0.0],
+    [0.21, 0.30, 0.0],
+    [0.27, 0.30, 0.0]
+  ],
+  "members": [
+    [0, 1],
+    [0, 2],
+    [0, 3],
+    [0, 4],
+    [0, 5],
+    [0, 6],
+    [0, 7],
+    [0, 8],
+    [0, 9],
+    [0, 10],
+    [0, 11],
+    [1, 12],
+    [1, 13],
+    [1, 14],
+    [1, 15],
+    [1, 16],
+    [1, 17],
+    [1, 18],
+    [1, 19],
+    [1, 20],
+    [1, 21]
+  ],
+  "explanation": "Two reinforced impact hubs sit directly on the expected ball paths. Each distributes force among five rear compression struts and five front tension ties, minimizing reliance on weak bending joints. Twenty independent ground anchors provide redundancy. A horizontal connecting member catches central impacts and resists lateral separation of the hubs."
+}
+```

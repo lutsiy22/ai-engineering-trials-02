@@ -1,0 +1,6 @@
+Sticks 44 (nodes 12-17) and 45 (nodes 13-16) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 46 (nodes 13-18) and 47 (nodes 14-17) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 48 (nodes 14-19) and 49 (nodes 15-18) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 50 (nodes 16-21) and 51 (nodes 17-20) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 52 (nodes 17-22) and 53 (nodes 18-21) come 0.0 cm close without sharing a node (min 5 cm).
+Sticks 54 (nodes 18-23) and 55 (nodes 19-22) come 0.0 cm close without sharing a node (min 5 cm).
